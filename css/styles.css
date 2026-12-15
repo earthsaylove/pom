@@ -1,10 +1,17 @@
-@import url("https://fonts.googleapis.com/css2?family=Schoolbell&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Kode+Mono:wght@400..700&display=swap");
+
+/* D Purple: #271D50
+G Purple: #7545B6
+Fuschia: #B454C4
+L Teal: #95DFED */
 
 body {
-  font-family: "Schoolbell", cursive;
+  font-family: "Kode Mono", monospace;
   font-weight: 400;
   font-style: normal;
-  background-color: #776391;
+  /*   color: #271D50; */
+  background-color: #7545b6;
+  padding: 10px;
 }
 
 header ul {
@@ -12,7 +19,7 @@ header ul {
 }
 
 .navbar {
-  background-color: #3cacae;
+  background-color: #b454c4;
   padding: 1rem 2rem;
   display: flex;
   align-items: center;
@@ -21,7 +28,7 @@ header ul {
   position: sticky;
   top: 0;
   text-align: center;
-  border-bottom: 15px double #c26dbc;
+  border-bottom: 15px double #271d50;
   /*  responsive layout with flexbox  */
 }
 
@@ -47,7 +54,7 @@ header ul {
 }
 
 h1 {
-  color: #c3fffc;
+  color: #95dfed;
   text-align: center;
   font-size: 64px;
 }
@@ -68,7 +75,6 @@ p {
 }
 
 ul {
-  background-color: #eeb5eb;
   font-size: 24px;
   text-align: center;
   list-style-position: inside;
@@ -76,7 +82,8 @@ ul {
 }
 
 img {
-  height: 840px;
+  height: 1243px;
+  /*   object-fit: none; */
 }
 
 a:hover {
@@ -90,12 +97,17 @@ a:hover {
   /* Flex-flow is a combination of flex direction and flex-wrap. */
   gap: 0.5rem;
   flex-flow: row wrap;
+  justify-content: center;
 }
 
 .card {
   flex: 0 0 100%;
   gap: 2rem;
-  background-color: #eeb5eb;
+  background-color: #95dfed;
   border: 5px solid #c26dbc;
+  border-style: dotted;
+  max-width: 600px;
+  /*   height: 300px; */
+  align-items: center;
   /*   max-width: 360px; */
 }
